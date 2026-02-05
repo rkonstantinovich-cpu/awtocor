@@ -1,0 +1,5 @@
+{
+  "name": "AutoPost AI",
+  "description": "An intelligent car post generator. Paste a car listing link, and the AI will extract parameters, generate a professional sales post, and create a stunning visual for your social media.",
+  "requestFramePermissions": []
+}

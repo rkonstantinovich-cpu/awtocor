@@ -1,0 +1,19 @@
+
+{
+  "name": "AutoPost AI Generator",
+  "short_name": "AutoPost",
+  "description": "AI-powered car post generator and customs calculator.",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/741/741407.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
